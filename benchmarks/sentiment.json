@@ -1,0 +1,27 @@
+{
+  "name": "sentiment-analysis",
+  "description": "Classify customer sentiment from their message as positive, negative, or neutral. Output exactly one word.",
+  "metric": "accuracy",
+  "test_cases": [
+    {"input": "I absolutely love this product! Best purchase ever.", "expected": "positive"},
+    {"input": "This is terrible. Complete waste of money.", "expected": "negative"},
+    {"input": "It's okay, nothing special really.", "expected": "neutral"},
+    {"input": "Amazing quality and fast shipping!", "expected": "positive"},
+    {"input": "Worst customer service I've ever experienced.", "expected": "negative"},
+    {"input": "Pretty average. Does the job.", "expected": "neutral"},
+    {"input": "Exceeded all my expectations, will buy again!", "expected": "positive"},
+    {"input": "Broken on arrival, very disappointed.", "expected": "negative"},
+    {"input": "Not great, not terrible. Just fine.", "expected": "neutral"},
+    {"input": "Five stars! Highly recommended to everyone.", "expected": "positive"},
+    {"input": "Do not buy this. Regret my purchase.", "expected": "negative"},
+    {"input": "Meh, it's whatever. I've seen better.", "expected": "neutral"},
+    {"input": "Perfect gift for my family, they loved it!", "expected": "positive"},
+    {"input": "The description was misleading. False advertising.", "expected": "negative"},
+    {"input": "Decent for the price, nothing fancy.", "expected": "neutral"},
+    {"input": "Life-changing product, seriously impressed!", "expected": "positive"},
+    {"input": "Arrived damaged and late. Horrible.", "expected": "negative"},
+    {"input": "It works as advertised. No complaints.", "expected": "neutral"},
+    {"input": "The quality is outstanding. Worth every penny.", "expected": "positive"},
+    {"input": "Complete junk. Save your money.", "expected": "negative"}
+  ]
+}
